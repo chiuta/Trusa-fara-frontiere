@@ -3,7 +3,7 @@
   "slug": "trusa-fara-frontiere",
   "name": "Trusa fără frontiere — 16 module offline, inspirate din catalogul YunoHost",
   "version": "2.2.3",
-  "updated": "2026-11-20",
+  "updated": "2026-11-22",
   "description": "Trusă de 16 unelte într-un singur fișier HTML, fără cont și fără trimitere de date: regex, JSON, diff, hash, parole, calculator subnet, notițe, foaie de calcul, Kanban și altele.",
   "egress": [],
   "permissions": [
@@ -18,8 +18,8 @@
     "trusa-fara-frontiere.",
     "trusa-fara-frontiere.lang"
   ],
-  "sizeBytes": 780215,
-  "sha256": "25601ddb36d12a171d72888c36fa0b094dcb04864bafe6cf9c75ce54f6df3edb",
+  "sizeBytes": 780275,
+  "sha256": "e816150a57203c4abd92bd2093bff7e5f0b9568e62e7180f7b4e89f2fbc8b937",
   "csp": {
     "present": true,
     "directives": {
@@ -31,7 +31,8 @@
       "connect-src": "'none'",
       "base-uri": "'none'",
       "form-action": "'none'",
-      "manifest-src": "'self'"
+      "manifest-src": "'self'",
+      "upgrade-insecure-requests": "''"
     },
     "scriptInline": "hash",
     "connect": "'none'"
