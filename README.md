@@ -130,7 +130,7 @@ Text only: the list of the 16 modules (from the code) in the app and in the READ
 
 ## License
 
-MIT — see the LICENSE file.
+Apache-2.0 — see the LICENSE file.
 
 ## Author
 
@@ -138,4 +138,4 @@ Alexio — Alexandru-Ionuț Chiuță, contact: alexio@trom.tf. Built with Claude
 
 ## Summary
 
-Trusa fără frontiere ("Toolkit without borders") is a single-file, Romanian-language toolkit of 16 small offline tools: regex tester (Worker with timeout), JSON, diff, hash/encoding, file inspector, CSPRNG password and passphrase generator, subnet calculator, unit converter, Markdown notebook, mini spreadsheet, mind map, Kanban, ledger, snippet vault and an RSS/Atom file reader. No network requests (CSP `connect-src 'none'`), no telemetry; data stays unencrypted in `localStorage` with JSON export/import. Licence: MIT (see the LICENSE file).
+Trusa fără frontiere ("Toolkit without borders") is a single-file, Romanian-language toolkit of 16 small offline tools: regex tester (Worker with timeout), JSON, diff, hash/encoding, file inspector, CSPRNG password and passphrase generator, subnet calculator, unit converter, Markdown notebook, mini spreadsheet, mind map, Kanban, ledger, snippet vault and an RSS/Atom file reader. No network requests (CSP `connect-src 'none'`), no telemetry; data stays unencrypted in `localStorage` with JSON export/import. Licence: Apache-2.0 (see the LICENSE file).

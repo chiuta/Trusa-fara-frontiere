@@ -96,7 +96,7 @@ Lade `index.html` herunter und öffne sie in einem Browser; sie hat keine Abhän
 
 ## Lizenz
 
-MIT — siehe Datei LICENSE.
+Apache-2.0 — siehe Datei LICENSE.
 
 ## Autor
 
@@ -104,4 +104,4 @@ Alexio — Alexandru-Ionuț Chiuță, Kontakt: alexio@trom.tf. Mit Claude (Anthr
 
 ## Zusammenfassung
 
-Trusa fără frontiere („Werkzeugkasten ohne Grenzen“) ist ein rumänischsprachiger Einzeldatei-Werkzeugkasten mit 16 kleinen Offline-Tools: Regex-Tester (Worker mit Zeitlimit), JSON, Diff, Transformationsketten, Hash/Kodierung, Datei-Inspektor, CSPRNG-Passwort- und Passphrase-Generator, Subnetz-Rechner, Einheitenumrechner, Markdown-Notizbuch, Mini-Tabellenkalkulation, Mindmap, Kanban, Finanzjournal, Snippet-Tresor und ein RSS/Atom-Dateileser. Keine Netzwerkanfragen (CSP `connect-src 'none'`), keine Telemetrie; die Daten bleiben unverschlüsselt in `localStorage`, mit JSON-Export/-Import. Lizenz: MIT (siehe Datei LICENSE).
+Trusa fără frontiere („Werkzeugkasten ohne Grenzen“) ist ein rumänischsprachiger Einzeldatei-Werkzeugkasten mit 16 kleinen Offline-Tools: Regex-Tester (Worker mit Zeitlimit), JSON, Diff, Transformationsketten, Hash/Kodierung, Datei-Inspektor, CSPRNG-Passwort- und Passphrase-Generator, Subnetz-Rechner, Einheitenumrechner, Markdown-Notizbuch, Mini-Tabellenkalkulation, Mindmap, Kanban, Finanzjournal, Snippet-Tresor und ein RSS/Atom-Dateileser. Keine Netzwerkanfragen (CSP `connect-src 'none'`), keine Telemetrie; die Daten bleiben unverschlüsselt in `localStorage`, mit JSON-Export/-Import. Lizenz: Apache-2.0 (siehe Datei LICENSE).

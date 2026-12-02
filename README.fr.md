@@ -96,7 +96,7 @@ Téléchargez `index.html` et ouvrez-le dans un navigateur ; il n'a aucune dépe
 
 ## Licence
 
-MIT — voir le fichier LICENSE.
+Apache-2.0 — voir le fichier LICENSE.
 
 ## Auteur
 
@@ -104,4 +104,4 @@ Alexio — Alexandru-Ionuț Chiuță, contact : alexio@trom.tf. Construit avec C
 
 ## Résumé
 
-Trusa fără frontiere (« Trousse sans frontières ») est une trousse monofichier, en langue roumaine, de 16 petits outils hors ligne : testeur de regex (Worker avec délai), JSON, diff, chaînes de transformations, hash/encodage, inspecteur de fichiers, générateur de mots de passe et de phrases secrètes CSPRNG, calculateur de sous-réseau, convertisseur d'unités, bloc-notes Markdown, mini tableur, carte mentale, Kanban, journal financier, coffre de fragments et lecteur de fichiers RSS/Atom. Aucune requête réseau (CSP `connect-src 'none'`), aucune télémétrie ; les données restent non chiffrées dans `localStorage`, avec export/import JSON. Licence : MIT (voir le fichier LICENSE).
+Trusa fără frontiere (« Trousse sans frontières ») est une trousse monofichier, en langue roumaine, de 16 petits outils hors ligne : testeur de regex (Worker avec délai), JSON, diff, chaînes de transformations, hash/encodage, inspecteur de fichiers, générateur de mots de passe et de phrases secrètes CSPRNG, calculateur de sous-réseau, convertisseur d'unités, bloc-notes Markdown, mini tableur, carte mentale, Kanban, journal financier, coffre de fragments et lecteur de fichiers RSS/Atom. Aucune requête réseau (CSP `connect-src 'none'`), aucune télémétrie ; les données restent non chiffrées dans `localStorage`, avec export/import JSON. Licence : Apache-2.0 (voir le fichier LICENSE).

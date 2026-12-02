@@ -96,7 +96,7 @@ Töltsd le az `index.html` fájlt, és nyisd meg egy böngészőben; nincsenek f
 
 ## Licenc
 
-MIT — lásd a LICENSE fájlt.
+Apache-2.0 — lásd a LICENSE fájlt.
 
 ## Szerző
 
@@ -104,4 +104,4 @@ Alexio — Alexandru-Ionuț Chiuță, elérhetőség: alexio@trom.tf. A szerző 
 
 ## Összefoglaló
 
-A Trusa fără frontiere („Határok nélküli készlet”) egy egyfájlos, román nyelvű készlet 16 kis offline eszközzel: regextesztelő (Worker időkorláttal), JSON, átalakítási láncok, diff, hash/kódolás, fájlvizsgáló, CSPRNG jelszó- és jelmondatgenerátor, alhálózat-számoló, mértékegység-átváltó, Markdown jegyzetfüzet, mini táblázatkezelő, gondolattérkép, Kanban, pénzügyi napló, szövegrészlet-trezor és RSS/Atom-fájlolvasó. Nincsenek hálózati kérések (CSP `connect-src 'none'`), nincs telemetria; az adatok titkosítatlanul maradnak a `localStorage`-ban, JSON-exporttal/-importtal. Licenc: MIT (lásd a LICENSE fájlt).
+A Trusa fără frontiere („Határok nélküli készlet”) egy egyfájlos, román nyelvű készlet 16 kis offline eszközzel: regextesztelő (Worker időkorláttal), JSON, átalakítási láncok, diff, hash/kódolás, fájlvizsgáló, CSPRNG jelszó- és jelmondatgenerátor, alhálózat-számoló, mértékegység-átváltó, Markdown jegyzetfüzet, mini táblázatkezelő, gondolattérkép, Kanban, pénzügyi napló, szövegrészlet-trezor és RSS/Atom-fájlolvasó. Nincsenek hálózati kérések (CSP `connect-src 'none'`), nincs telemetria; az adatok titkosítatlanul maradnak a `localStorage`-ban, JSON-exporttal/-importtal. Licenc: Apache-2.0 (lásd a LICENSE fájlt).

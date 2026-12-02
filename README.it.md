@@ -96,7 +96,7 @@ Scarica `index.html` e aprilo in un browser; non ha dipendenze. Per un server lo
 
 ## Licenza
 
-MIT — vedi il file LICENSE.
+Apache-2.0 — vedi il file LICENSE.
 
 ## Autore
 
@@ -104,4 +104,4 @@ Alexio — Alexandru-Ionuț Chiuță, contatto: alexio@trom.tf. Costruito con Cl
 
 ## Sintesi
 
-Trusa fără frontiere («Kit senza frontiere») è un kit a file singolo, in lingua rumena, di 16 piccoli strumenti offline: tester di regex (Worker con timeout), JSON, diff, catene di trasformazioni, hash/codifica, ispettore di file, generatore di password e passphrase CSPRNG, calcolatore di subnet, convertitore di unità, taccuino Markdown, mini foglio di calcolo, mappa mentale, Kanban, registro finanziario, vault di frammenti e lettore di file RSS/Atom. Nessuna richiesta di rete (CSP `connect-src 'none'`), nessuna telemetria; i dati restano non cifrati in `localStorage`, con esportazione/importazione JSON. Licenza: MIT (vedi il file LICENSE).
+Trusa fără frontiere («Kit senza frontiere») è un kit a file singolo, in lingua rumena, di 16 piccoli strumenti offline: tester di regex (Worker con timeout), JSON, diff, catene di trasformazioni, hash/codifica, ispettore di file, generatore di password e passphrase CSPRNG, calcolatore di subnet, convertitore di unità, taccuino Markdown, mini foglio di calcolo, mappa mentale, Kanban, registro finanziario, vault di frammenti e lettore di file RSS/Atom. Nessuna richiesta di rete (CSP `connect-src 'none'`), nessuna telemetria; i dati restano non cifrati in `localStorage`, con esportazione/importazione JSON. Licenza: Apache-2.0 (vedi il file LICENSE).

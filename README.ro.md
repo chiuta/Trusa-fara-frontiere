@@ -130,7 +130,7 @@ Doar text: lista celor 16 module (din cod) în aplicație și în README, linii 
 
 ## Licență
 
-MIT — vezi fișierul LICENSE.
+Apache-2.0 — vezi fișierul LICENSE.
 
 ## Autor
 
@@ -138,4 +138,4 @@ Alexio — Alexandru-Ionuț Chiuță, contact: alexio@trom.tf. Construit cu Clau
 
 ## Rezumat
 
-Trusa fără frontiere este un set de instrumente într-un singur fișier, în limba română, cu 16 mici instrumente offline: tester regex (Worker cu timeout), JSON, diff, hash/codificare, inspector de fișiere, generator CSPRNG de parole și fraze-parolă, calculator de subrețele, convertor de unități, caiet Markdown, mini foaie de calcul, hartă mentală, Kanban, registru, seif de fragmente, lanțuri de transformări și cititor de fișiere RSS/Atom. Fără cereri de rețea (CSP `connect-src 'none'`), fără telemetrie; datele rămân necriptate în `localStorage`, cu export/import JSON. Licență: MIT (vezi fișierul LICENSE).
+Trusa fără frontiere este un set de instrumente într-un singur fișier, în limba română, cu 16 mici instrumente offline: tester regex (Worker cu timeout), JSON, diff, hash/codificare, inspector de fișiere, generator CSPRNG de parole și fraze-parolă, calculator de subrețele, convertor de unități, caiet Markdown, mini foaie de calcul, hartă mentală, Kanban, registru, seif de fragmente, lanțuri de transformări și cititor de fișiere RSS/Atom. Fără cereri de rețea (CSP `connect-src 'none'`), fără telemetrie; datele rămân necriptate în `localStorage`, cu export/import JSON. Licență: Apache-2.0 (vezi fișierul LICENSE).
