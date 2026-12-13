@@ -1,0 +1,23 @@
+// Navigare cu tastatura în bara laterală. Rulare: node tests/sidebar-keys.test.mjs
+import {launch, check, summary} from "./_lib.mjs";
+const {browser, page, st} = await launch();
+const act = () => page.evaluate(() => document.activeElement.textContent.trim());
+const first = await page.evaluate(() => document.querySelector("#sidebar button.mod-btn").textContent.trim());
+const total = await page.evaluate(() => document.querySelectorAll("#sidebar button.mod-btn").length);
+check("16 module în bară", total === 16, total);
+await page.focus("#sidebar button.mod-btn");
+await page.keyboard.press("ArrowDown");
+check("ArrowDown mută pe al doilea modul", (await act()) !== first);
+await page.keyboard.press("ArrowUp");
+check("ArrowUp revine", (await act()) === first);
+await page.keyboard.press("ArrowUp");
+check("ArrowUp la primul rămâne pe loc", (await act()) === first);
+await page.keyboard.press("End");
+const last = await page.evaluate(() => [...document.querySelectorAll("#sidebar button.mod-btn")].pop().textContent.trim());
+check("End -> ultimul modul", (await act()) === last);
+await page.keyboard.press("Home");
+check("Home -> primul modul", (await act()) === first);
+await page.keyboard.press("ArrowDown"); await page.keyboard.press("Enter"); await page.waitForTimeout(300);
+check("Enter activează modulul (aria-current)", await page.evaluate(() => document.querySelectorAll("#sidebar [aria-current=page]").length === 1));
+check("0 erori, 0 rețea", st.errs.length === 0 && st.net.length === 0, st);
+await browser.close(); summary();
