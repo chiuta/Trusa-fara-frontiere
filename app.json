@@ -18,14 +18,14 @@
     "trusa-fara-frontiere.",
     "trusa-fara-frontiere.lang"
   ],
-  "sizeBytes": 835144,
-  "sha256": "ce12249c095a34afbcae100dbb00b2c717a1495c9d0f4c571e033709d65913ed",
+  "sizeBytes": 837582,
+  "sha256": "306c0e53942df9846b8fb07856838e574014572eeced57dedb3ee800414523e1",
   "csp": {
     "present": true,
     "directives": {
       "default-src": "'none'",
       "style-src": "'unsafe-inline'",
-      "script-src": "'self' sha256×8",
+      "script-src": "'self' sha256×9",
       "img-src": "'self' data: blob:",
       "worker-src": "'self' blob:",
       "connect-src": "'none'",
